@@ -7,5 +7,5 @@ graph LR
     Bot --> API[Spring Boot API]
     API --> Engine[Recommendation Engine]
     Engine --> DB[(PostgreSQL)]
-    Engine --> Cache[(Redis)]
+    Engine --> Cache[(CacheManager)]
     ExternalSystem --> |Clear Cache| Cache
