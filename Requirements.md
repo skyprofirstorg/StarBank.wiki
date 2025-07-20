@@ -12,15 +12,15 @@
 
 ## Диаграмма вариантов использования (Use Case Diagram)
 ```mermaid
-%% Диаграмма вариантов использования
-usecaseDiagram
-actor User
-actor Manager
-actor ExternalSystem
+flowchart LR
+    User((User))
+    Manager((Manager))
+    External((External System))
 
-User --> (Get Recommendations)
-Manager --> (Manage Dynamic Rules)
-Manager --> (View Statistics)
-ExternalSystem --> (Clear Cache)
+    User --> |"Get Recommendations"| UC1([Get Recommendations])
+    Manager --> |"Manage Rules"| UC2([Manage Dynamic Rules])
+    Manager --> |"View Statistics"| UC3([View Statistics])
+    External --> |"Clear Cache"| UC4([Clear Cache])
+
 
 (Менеджер, Пользователь, Внешняя система)
