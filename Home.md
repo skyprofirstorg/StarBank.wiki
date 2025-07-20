@@ -30,10 +30,9 @@ Telegram-бот, который анализирует транзакции по
 ## 3. Таблица отслеживания требований
 | ID   | Тип             | Описание                        | GitHub Issue | Merge Request | Branch             |
 |------|-----------------|---------------------------------|--------------|---------------|--------------------|
-| US-1 | User Story      | Рекомендации в Telegram         | #5           | !5            | feature/telegram   |
-| US-2 | User Story      | Управление правилами            | #6           | !6            | feature/manager    |
-| US-3 | User Story      | Сброс кеша                      | #7           | !7            | feature/cache      |
-| NFR-1| Non-functional  | 1000 req/min                    | #8           | !8            | feature/perf       |
+| US-1 | User Story      | Рекомендации                    | #3           | !3            | project            |
+| US-2 | User Story      | Добавление динамических правил  | #7           | !7            | hotfix             |
+| US-3 | User Story      | Добавление Телеграм Бота        | #9           | !9            | Dev/addbot         |
 
 ---
 
@@ -46,7 +45,7 @@ graph LR
     Bot --> API[Spring Boot API]
     API --> Engine[Recommendation Engine]
     Engine --> DB[(PostgreSQL)]
-    Engine --> Cache[(Redis)]
+    Engine --> Cache[(ManagerCache)]
     ExternalSystem --> |Clear Cache| Cache
 ```
 
@@ -81,9 +80,9 @@ flowchart TD
 `http://localhost:8080/swagger-ui.html`
 
 Примеры:
-- **GET /api/v1/recommendations?userId={id}**
-- **POST /api/v1/rules** — добавить новое правило.
-- **POST /api/v1/cache/clear** — сбросить кеш.
+- **GET /api/v1/recommendations/{id}**
+- **POST /api/v1/rule** — добавить новое правило.
+- **POST /api/v1/Managament/clear-caches** — сбросить кеш.
 
 ---
 
