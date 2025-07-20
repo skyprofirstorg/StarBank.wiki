@@ -5,10 +5,12 @@
 - Redis
 - Docker (опционально для контейнеризации)
 
-## Сборка JAR
+## Сборка JAR maven
 mvn clean package
+## Сборка JAR gradle
 gradle build
 
-## Запуск 
+## Запуск maven
 java -jar target/starbank-*VERSION*
+## Запуск gradle
 java -jar build/libs/starbank-*VERSION*
