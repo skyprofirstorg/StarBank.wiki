@@ -11,5 +11,16 @@
 - **NFR-3:** Поддержка масштабирования через Docker/Kubernetes.
 
 ## Диаграмма вариантов использования (Use Case Diagram)
-![Use Case](./images/use_case.png)
+```mermaid
+%% Диаграмма вариантов использования
+usecaseDiagram
+actor User
+actor Manager
+actor ExternalSystem
+
+User --> (Get Recommendations)
+Manager --> (Manage Dynamic Rules)
+Manager --> (View Statistics)
+ExternalSystem --> (Clear Cache)
+
 (Менеджер, Пользователь, Внешняя система)
