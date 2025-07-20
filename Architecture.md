@@ -12,7 +12,17 @@
 - Внешняя аналитическая система
 
 ## Диаграмма деятельности (Activity Diagram)
-![Activity Diagram](./images/activity_diagram.png)
+```mermaid
+flowchart LR
+    User((User))
+    Manager((Manager))
+    External((External System))
+
+    User --> |"Get Recommendations"| UC1([Get Recommendations])
+    Manager --> |"Manage Rules"| UC2([Manage Dynamic Rules])
+    Manager --> |"View Statistics"| UC3([View Statistics])
+    External --> |"Clear Cache"| UC4([Clear Cache])
+
 
 *Алгоритм:*
 1. Telegram-бот получает сообщение.
