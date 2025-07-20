@@ -23,4 +23,3 @@ flowchart LR
     External --> |"Clear Cache"| UC4([Clear Cache])
 
 
-(Менеджер, Пользователь, Внешняя система)
