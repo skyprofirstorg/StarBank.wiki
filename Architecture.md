@@ -1,15 +1,16 @@
 # Архитектура
 
 ## Диаграмма компонентов
-![Component Diagram](./images/component_diagram.png)
+```markdown
+```mermaid
+graph LR
+    User --> |Telegram| Bot[Telegram Bot]
+    Bot --> API[Spring Boot API]
+    API --> Engine[Recommendation Engine]
+    Engine --> DB[(PostgreSQL)]
+    Engine --> Cache[(Redis)]
+    ExternalSystem --> |Clear Cache| Cache
 
-**Компоненты:**
-- Recomendation Controller (Spring Boot)
-- Recommendation Service (логика рекомендаций)
-- Rules (динамические/статические правила)
-- PostgreSQL (данные транзакций)
-- Spring framework CacheManager(кеш)
-- Внешняя аналитическая система
 
 ## Диаграмма деятельности (Activity Diagram)
 ```mermaid
