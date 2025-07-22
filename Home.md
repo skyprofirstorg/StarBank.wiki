@@ -119,18 +119,10 @@ flowchart TD
 ```bash
 mvn clean package
 ```
-### Сборка JAR gradle
-```
-gradle build
-```
 
 ### Запуск maven
 ```bash
 java -jar target/starbank-VERSION.jar
 ```
 
-### Запуск gradle
-```bash
-java -jar build/libs/starbank-VERSION.jar
-```
 
