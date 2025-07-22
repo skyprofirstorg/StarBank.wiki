@@ -63,15 +63,20 @@ flowchart LR
 ```
 
 ### Диаграмма деятельности
-```mermaid
+---
+title: Activity Diagram
+---
 flowchart TD
-    Start([Start]) --> GetData[Get Transactions]
-    GetData --> ApplyStatic[Apply Static Rules]
-    ApplyStatic --> ApplyDynamic[Apply Dynamic Rules]
-    ApplyDynamic --> Generate[Generate Recommendations]
-    Generate --> Send[Send Response to User]
-    Send --> End([End])
-```
+    User([Пользователь]) --> |Запрос рекомендаций| Bot[Telegram Bot]
+    Bot --> |Запрос транзакций| API[API Банка]
+    API --> Bot
+    Bot --> |Применение правил| Rules[Модуль правил]
+    Rules --> Bot
+    Bot --> |Отправка рекомендаций| User
+    
+    Manager([Менеджер]) --> |Изменение правил| Rules
+    External([Внешняя система]) --> |Сброс кэша| Bot
+
 
 ---
 
