@@ -63,9 +63,7 @@ flowchart LR
 ```
 
 ### Диаграмма деятельности
----
-title: Activity Diagram
----
+```mermaid
 flowchart TD
     User([Пользователь]) --> |Запрос рекомендаций| Bot[Telegram Bot]
     Bot --> |Запрос транзакций| API[API Банка]
@@ -76,9 +74,7 @@ flowchart TD
     
     Manager([Менеджер]) --> |Изменение правил| Rules
     External([Внешняя система]) --> |Сброс кэша| Bot
-
-
----
+```
 
 ## 5. REST API
 Документация доступна по адресу:  
